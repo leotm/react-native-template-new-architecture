@@ -11,3 +11,29 @@ index a50585b2c9d4e2826a1aca5b07655a88a23dc656..99765b8b0d801861cb69ecdb7230f27e
    s.source       = { :git => "https://github.com/react-native-async-storage/async-storage.git", :tag => "#{s.version}" }
    s.resource_bundles = { "AsyncStorage_resources" => "apple/PrivacyInfo.xcprivacy" }
  
+diff --git a/android/config.gradle b/android/config.gradle
+index 0b12d2f40d1154ef3a61f0ccfa20aa7dd1c7be53..25be6d0a2f3e800f235fd084356ec8e8b47cd5c6 100644
+--- a/android/config.gradle
++++ b/android/config.gradle
+@@ -33,6 +33,7 @@ String getKspVersion(String kotlinVersion) {
+     // https://kotlinlang.org/docs/releases.html#release-details
+     // https://github.com/google/ksp/releases
+     def kspVersions = [
++            "2.3.15",
+             "2.2.20-2.0.4",
+             "2.2.10-2.0.2",
+             "2.2.0-2.0.2",
+@@ -48,6 +49,13 @@ String getKspVersion(String kotlinVersion) {
+         return found
+     }
+ 
++    def (major, minor) = kotlinVersion.tokenize('.')
++    String sameMajorMinorKspVersion = kspVersions.find { it.startsWith("$major.$minor") }
++    if (sameMajorMinorKspVersion != null) {
++        logger.warn("[AsyncStorage] Could not find ksp version for $kotlinVersion. Min. supported kotlin is 2.1.0. Using comaptible ksp: $sameMajorMinorKspVersion")
++        return sameMajorMinorKspVersion
++    }
++
+     String defKsp = kspVersions.last()
+     logger.warn("[AsyncStorage] Could not find ksp version for $kotlinVersion. Min. supported kotlin is 2.1.0. Using default ksp: $defKsp")
+     return defKsp
