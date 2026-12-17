@@ -3041,9 +3041,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native-community/datetimepicker@npm:9.3.0":
-  version: 9.3.0
-  resolution: "@react-native-community/datetimepicker@npm:9.3.0"
+"@react-native-community/datetimepicker@npm:9.3.1":
+  version: 9.3.1
+  resolution: "@react-native-community/datetimepicker@npm:9.3.1"
   dependencies:
     invariant: "npm:^2.2.4"
   peerDependencies:
@@ -3056,7 +3056,7 @@ __metadata:
       optional: true
     react-native-windows:
       optional: true
-  checksum: 10/df05c010ff9a267b8760b9a4ee161457935264818ae8d0ecd4fab9165aa91f40ee746db6cdb9893ad7f23881880cf36aec288c09dc3e8797ebe1919fb20f5ec7
+  checksum: 10/25181e9235301c1241066a7e73c25fed3f3173589bbde58d5ec85f00cc313c39b222100ca833ec8f7bea13307b986990af17678586b711d37a12c9982457339d
   languageName: node
   linkType: hard
 
@@ -17222,7 +17222,7 @@ __metadata:
     "@lavamoat/react-native-lockdown": "npm:3.0.0"
     "@react-native-async-storage/async-storage": "patch:@react-native-async-storage/async-storage@npm%3A3.1.1#~/.yarn/patches/@react-native-async-storage-async-storage-npm-3.1.1-1905bccfdf.patch"
     "@react-native-community/cli": "npm:21.0.0-alpha.1"
-    "@react-native-community/datetimepicker": "npm:9.3.0"
+    "@react-native-community/datetimepicker": "npm:9.3.1"
     "@react-native-community/slider": "npm:5.2.2"
     "@react-native/babel-preset": "npm:0.89.0-rc.3"
     "@react-native/community-cli-plugin": "npm:0.89.0-rc.3"
