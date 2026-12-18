@@ -3044,19 +3044,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/babel-plugin-codegen@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/babel-plugin-codegen@npm:0.89.0-rc.3"
-  dependencies:
-    "@babel/traverse": "npm:^7.29.10"
-    "@react-native/codegen": "npm:0.89.0-rc.3"
-  checksum: 10/2eb958c64254f3d443bf3a4fbae7928d3951e649fdf346bbc6b1ed574472d5b561a00b21d9dbccbd9cdb4f8d9362ee8bdfd5b2ae4ba8e5953a954ef38d123d52
+"@react-native/asset-utils@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/asset-utils@npm:0.89.1"
+  checksum: 10/86430fc18b4f2b8e92ed797e5cd033197447cc99fe21b8715072c1aa08243282d6d82c63afbdb82dfcdbce9fb8bba87e02c75c7af56470be6dabcea63285ad8e
   languageName: node
   linkType: hard
 
-"@react-native/babel-preset@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/babel-preset@npm:0.89.0-rc.3"
+"@react-native/babel-plugin-codegen@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/babel-plugin-codegen@npm:0.89.1"
+  dependencies:
+    "@babel/traverse": "npm:^7.29.10"
+    "@react-native/codegen": "npm:0.89.1"
+  checksum: 10/3a0868b3858edadf5a6f99452e127db7576e1205c534ca9e551e9e718a960434ed647874a24ff8d671254d206814fc91ca3eb362aadedba44b9c51e4f10a2597
+  languageName: node
+  linkType: hard
+
+"@react-native/babel-preset@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/babel-preset@npm:0.89.1"
   dependencies:
     "@babel/core": "npm:^7.25.2"
     "@babel/plugin-proposal-export-default-from": "npm:^7.24.7"
@@ -3083,13 +3090,13 @@ __metadata:
     "@babel/plugin-transform-typescript": "npm:^7.25.2"
     "@babel/plugin-transform-unicode-property-regex": "npm:^7.25.9"
     "@babel/plugin-transform-unicode-regex": "npm:^7.24.7"
-    "@react-native/babel-plugin-codegen": "npm:0.89.0-rc.3"
+    "@react-native/babel-plugin-codegen": "npm:0.89.1"
     babel-plugin-transform-flow-enums: "npm:^0.0.2"
     flow-parser: "npm:0.336.0"
     react-refresh: "npm:^0.14.0"
   peerDependencies:
     "@babel/core": "*"
-  checksum: 10/438cf2af3f0b68dff699910b95ad54a2b4a699b3d9795f3e70207a67df971b2824e039e26c480241963e972f93dbe4c0a0349df1c353725cd0f9a5e497ca5f82
+  checksum: 10/2732cd5e936c0d6fea120204d22e2bde00faed881a79e53f9c8b8aed1aaf4da413ea44dfb0f1e55d78522f3fafe46968ea3da2ba88a02c93367b77ff8a4ae571
   languageName: node
   linkType: hard
 
@@ -3107,6 +3114,23 @@ __metadata:
   peerDependencies:
     "@babel/core": "*"
   checksum: 10/72de6b308d875d9500992dd3066dd88dcedeb30edeb1257808345ba95183f87e04b4ae3cf3e545c9126f268eb1d18a77e9fb95825d3747b287b9c52dff7309df
+  languageName: node
+  linkType: hard
+
+"@react-native/codegen@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/codegen@npm:0.89.1"
+  dependencies:
+    "@babel/core": "npm:^7.25.2"
+    "@babel/parser": "npm:^7.29.9"
+    flow-parser: "npm:0.336.0"
+    invariant: "npm:^2.2.4"
+    nullthrows: "npm:^1.1.1"
+    tinyglobby: "npm:^0.2.15"
+    yargs: "npm:^17.6.2"
+  peerDependencies:
+    "@babel/core": "*"
+  checksum: 10/6935fd501d8936d7eae9ba267adbec9bdc146422e052adb05d080e400cc702cc264f78526a6015dd8510e86e196062bbb1b9f2e7709e330271837fcd572d9781
   languageName: node
   linkType: hard
 
@@ -3133,10 +3157,40 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@react-native/community-cli-plugin@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/community-cli-plugin@npm:0.89.1"
+  dependencies:
+    "@react-native/asset-utils": "npm:0.89.1"
+    "@react-native/dev-middleware": "npm:0.89.1"
+    commander: "npm:^12.0.0"
+    debug: "npm:^4.4.0"
+    invariant: "npm:^2.2.4"
+    metro: "npm:^0.88.0"
+    semver: "npm:^7.1.3"
+  peerDependencies:
+    "@react-native-community/cli": "*"
+    "@react-native/metro-config": 0.89.1
+  peerDependenciesMeta:
+    "@react-native-community/cli":
+      optional: true
+    "@react-native/metro-config":
+      optional: true
+  checksum: 10/60b62a39e74677a7571c3a1901285fc8da644fcf2791ee974ab8d73ad620cb47bd0a70a30f22d49a8771978d0d3ef071796dae7a7ad54d93a91700ced1186b16
+  languageName: node
+  linkType: hard
+
 "@react-native/debugger-frontend@npm:0.89.0-rc.3":
   version: 0.89.0-rc.3
   resolution: "@react-native/debugger-frontend@npm:0.89.0-rc.3"
   checksum: 10/058faa6085e43170eaebe618307ddabdcbe29710196e127be45fc23d2ad74daa07935082a9b0d59977f85712f8fa665fbd81235c2b9a8c075535523a4be093fe
+  languageName: node
+  linkType: hard
+
+"@react-native/debugger-frontend@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/debugger-frontend@npm:0.89.1"
+  checksum: 10/49261c0ed5a5a8b32cb3a8f2d682048513e1017b7580f41d1550a52c174e7e371f6d012b56b5c2e88aed8b9eae34ac8ade2103003adf2a49ea522f08326125c5
   languageName: node
   linkType: hard
 
@@ -3148,6 +3202,17 @@ __metadata:
     debug: "npm:^4.4.0"
     fb-dotslash: "npm:0.5.8"
   checksum: 10/d2d8a65bd8f3119ef8a1218aafd68e21e680e38460fda7c1799d2f2dc947f30910cfd179a83dd1e6c89c215c40fdfd6e74b885c5ba70bfd4ed6a8050144c894a
+  languageName: node
+  linkType: hard
+
+"@react-native/debugger-shell@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/debugger-shell@npm:0.89.1"
+  dependencies:
+    cross-spawn: "npm:^7.0.6"
+    debug: "npm:^4.4.0"
+    fb-dotslash: "npm:0.5.8"
+  checksum: 10/fd227cf676b0d57161d63bf72af6840c8530d82737b9f07e59906bcfa4edfe28e5b7ef0e17e0d10c00bc8541811e54f51b35f3be7922fcf9c6edf9e6a76a27e0
   languageName: node
   linkType: hard
 
@@ -3169,13 +3234,31 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/eslint-config@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/eslint-config@npm:0.89.0-rc.3"
+"@react-native/dev-middleware@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/dev-middleware@npm:0.89.1"
+  dependencies:
+    "@isaacs/ttlcache": "npm:^1.4.1"
+    "@react-native/debugger-frontend": "npm:0.89.1"
+    "@react-native/debugger-shell": "npm:0.89.1"
+    connect: "npm:^3.6.5"
+    debug: "npm:^4.4.0"
+    invariant: "npm:^2.2.4"
+    nullthrows: "npm:^1.1.1"
+    open: "npm:^8.4.2"
+    serve-static: "npm:^1.16.2"
+    ws: "npm:^7.5.10"
+  checksum: 10/703fa0017789d4bb3bfccce2d262014f100901750ff1ef5c4cb85f21e7c6f26db44e8e66c6cc1c5d2e7c70e39f29157dd251a7a1490f1df751b1ccd242fe23f9
+  languageName: node
+  linkType: hard
+
+"@react-native/eslint-config@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/eslint-config@npm:0.89.1"
   dependencies:
     "@babel/core": "npm:^7.25.2"
     "@babel/eslint-parser": "npm:^7.25.1"
-    "@react-native/eslint-plugin": "npm:0.89.0-rc.3"
+    "@react-native/eslint-plugin": "npm:0.89.1"
     "@typescript-eslint/eslint-plugin": "npm:^8.59.2"
     "@typescript-eslint/parser": "npm:^8.59.2"
     eslint-config-prettier: "npm:^8.5.0"
@@ -3188,14 +3271,14 @@ __metadata:
   peerDependencies:
     eslint: ^8.0.0 || ^9.0.0
     prettier: ">=2"
-  checksum: 10/49ec6f3c74a15596ae338aa68b1a52faa0c1467f7cc869347539075a5b2c050bdce643c00b3a47856ff7abbdc0df6db6a13755a345ef07f63907a5c87b8fb210
+  checksum: 10/c8ce610047aeb4aeda8aa66796602832c4432b832bc1329b51bc80d3154697a929cab7051e58e3aeaf6083daf4b12ce07b51ead41d8a846c7662bec2ee2aab5c
   languageName: node
   linkType: hard
 
-"@react-native/eslint-plugin@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/eslint-plugin@npm:0.89.0-rc.3"
-  checksum: 10/ad0ac7d0d01f1df9528a9d9eaf362a6a9a5fc3a594b7530916dc7bee0af033bffb37ae80bf35e0a5557a40aa2385f04117c86c2a5271cf7e0d260f2f46e35be9
+"@react-native/eslint-plugin@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/eslint-plugin@npm:0.89.1"
+  checksum: 10/0de07a626c75b92ede2b9adb22657400bce5156d2b1016ecace856b461866641db9e1f75e2b4c54e9ae00c0c695803e5fa6e31e9f45809d7107fd453d9ccaaa5
   languageName: node
   linkType: hard
 
@@ -3206,67 +3289,67 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/jest-preset@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/jest-preset@npm:0.89.0-rc.3"
+"@react-native/jest-preset@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/jest-preset@npm:0.89.1"
   dependencies:
     "@babel/runtime": "npm:^7.25.0"
     "@jest/create-cache-key-function": "npm:^29.7.0"
-    "@react-native/js-polyfills": "npm:0.89.0-rc.3"
+    "@react-native/js-polyfills": "npm:0.89.1"
     babel-jest: "npm:^29.7.0"
     jest-environment-node: "npm:^29.7.0"
     regenerator-runtime: "npm:^0.13.2"
   peerDependencies:
     "@babel/core": ^7.25.2
     react: ^19.2.3
-    react-native: 0.89.0-rc.3
-  checksum: 10/9431f17c7af1f11367208ba16936717adcb7bc5062db2e892fc9eb514d88df6a8650f2eb4c7eb6e8596f212f3d5371c3109f35093dc57f63189e8c29cd92d187
+    react-native: 0.89.1
+  checksum: 10/450c4f0b815c5328d0245d8b46e212921ba8663778ec16b0d335a2d5c4cde99d9220a08494508bb0025f9953a8e4451fac61670341e4df05493e53572f4b802b
   languageName: node
   linkType: hard
 
-"@react-native/js-polyfills@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/js-polyfills@npm:0.89.0-rc.3"
-  checksum: 10/5a96f02d1f63f3ca541204cc1602d62825ed490eacfb89220bfdbc0f592f1926b161d15d057f5166a24d3013f8db366bca85c8f30561780e15f2d72cdfc433ac
+"@react-native/js-polyfills@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/js-polyfills@npm:0.89.1"
+  checksum: 10/af47a299fac7e707809622a9585f21760b8f5db59b13d883409e3781979fff1427b32b527427df7fbcbfc5c345a56c2778fbb0289e4db6ee5c281dd544fdd823
   languageName: node
   linkType: hard
 
-"@react-native/metro-babel-transformer@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/metro-babel-transformer@npm:0.89.0-rc.3"
+"@react-native/metro-babel-transformer@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/metro-babel-transformer@npm:0.89.1"
   dependencies:
     "@babel/core": "npm:^7.25.2"
-    "@react-native/babel-preset": "npm:0.89.0-rc.3"
+    "@react-native/babel-preset": "npm:0.89.1"
     flow-parser: "npm:0.336.0"
     nullthrows: "npm:^1.1.1"
   peerDependencies:
     "@babel/core": "*"
-  checksum: 10/af1cfa45d54c6b76d551e67c7ce98284490a7f8597a6e01c7e544bf93206c47e8a8d66374b5aa4cc061406371132fcf25fd12b48b3542562f81efce0c4287c53
+  checksum: 10/4b0065c98e057e397862bd072868f71ceef364aca71c70527da0a2027637c834ea2a18b4c38ce368700181572f428e0dd0f28b767a834b2f9c4d81e9e2039359
   languageName: node
   linkType: hard
 
-"@react-native/metro-config@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/metro-config@npm:0.89.0-rc.3"
+"@react-native/metro-config@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/metro-config@npm:0.89.1"
   dependencies:
-    "@react-native/js-polyfills": "npm:0.89.0-rc.3"
-    "@react-native/metro-babel-transformer": "npm:0.89.0-rc.3"
+    "@react-native/js-polyfills": "npm:0.89.1"
+    "@react-native/metro-babel-transformer": "npm:0.89.1"
     metro-config: "npm:^0.88.0"
-  checksum: 10/76cbfea47187eaf4c0b10d0ec9ac92218e9cd895efb42578196fe5d24e4aa632b743d7ec8f780646c097c1208ece812ad46db5184ab515c0b980985dfe0f208f
+  checksum: 10/9e33db49fc7abb11d46d23055c83eeb5a65871ec2209027261a6dd83ada5d8e46a8b43f48aeb3a5367649d650fcb2d47e54a64785722271ecc70f2b5211c0255
   languageName: node
   linkType: hard
 
-"@react-native/new-app-screen@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/new-app-screen@npm:0.89.0-rc.3"
+"@react-native/new-app-screen@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/new-app-screen@npm:0.89.1"
   peerDependencies:
     "@types/react": ^19.1.0
     react: "*"
-    react-native: 0.89.0-rc.3
+    react-native: 0.89.1
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/38276ee3640a59e545b7e410a5705ecdd443ed06a637a888061917c10d46a2720b49fb72d782bca39c88069946f96f9ff7ebf46b28ceb03266a90926282856a7
+  checksum: 10/6c193413158f21acd07c27886a80a774969296c3743d71e8192582241de939358c99712ae6df2983bfa2afe73ed091ce3fa780eb1c0ece4572c57ae0fcd1e2fd
   languageName: node
   linkType: hard
 
@@ -3277,10 +3360,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/typescript-config@npm:0.89.0-rc.3":
-  version: 0.89.0-rc.3
-  resolution: "@react-native/typescript-config@npm:0.89.0-rc.3"
-  checksum: 10/6871714e63e84a7d81fd68c13704185eedff3b358b77d53c012a306b792f28d862a426ce5bfc629c51d6fa9009b3b06e6bd134ce75ff7486988639e1b2e3cfe1
+"@react-native/typescript-config@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/typescript-config@npm:0.89.1"
+  checksum: 10/a91fefca0633a5b111962ca49056caadffc60a2b85c7bdf29ee34cc30fb51fbe9946566cb500290576b46637ac8936ae56e7844b11112007bdd0b9caf02a9264
   languageName: node
   linkType: hard
 
@@ -17194,13 +17277,13 @@ __metadata:
     "@react-native-community/cli": "npm:21.0.0-alpha.1"
     "@react-native-community/datetimepicker": "npm:9.3.1"
     "@react-native-community/slider": "npm:5.2.2"
-    "@react-native/babel-preset": "npm:0.89.0-rc.3"
-    "@react-native/community-cli-plugin": "npm:0.89.0-rc.3"
-    "@react-native/eslint-config": "npm:0.89.0-rc.3"
-    "@react-native/jest-preset": "npm:0.89.0-rc.3"
-    "@react-native/metro-config": "npm:0.89.0-rc.3"
-    "@react-native/new-app-screen": "npm:0.89.0-rc.3"
-    "@react-native/typescript-config": "npm:0.89.0-rc.3"
+    "@react-native/babel-preset": "npm:0.89.1"
+    "@react-native/community-cli-plugin": "npm:0.89.1"
+    "@react-native/eslint-config": "npm:0.89.1"
+    "@react-native/jest-preset": "npm:0.89.1"
+    "@react-native/metro-config": "npm:0.89.1"
+    "@react-native/new-app-screen": "npm:0.89.1"
+    "@react-native/typescript-config": "npm:0.89.1"
     "@storybook/addon-actions": "npm:6.5.16"
     "@storybook/addon-backgrounds": "npm:6.5.16"
     "@storybook/addon-controls": "npm:6.5.16"
